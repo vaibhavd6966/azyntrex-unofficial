@@ -1,0 +1,5 @@
+Contact: mailto:admin@azyntrex.com
+Expires: 2027-05-17T23:59:00.000Z
+Preferred-Languages: en
+Canonical: https://www.azyntrex.com/.well-known/security.txt
+Policy: https://www.azyntrex.com/security-policy

@@ -1,0 +1,11 @@
+/* TEAM */
+
+Company: Azyntrex Tech Services Pvt Ltd
+Founder: Vaibhav M. Devkar
+Website: https://www.azyntrex.com
+Location: Navi Mumbai, India
+
+/* SITE */
+
+Language: English
+Technology: HTML5, CSS3, PHP, JavaScript

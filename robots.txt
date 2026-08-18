@@ -1,0 +1,30 @@
+# robots.txt for Azyntrex Tech Services Pvt Ltd
+
+User-agent: *
+Allow: /
+
+# Important Directories
+Allow: /assets/
+Allow: /images/
+Allow: /css/
+Allow: /js/
+
+# Block Sensitive Files
+Disallow: /admin/
+Disallow: /config/
+Disallow: /includes/
+Disallow: /private/
+Disallow: /cgi-bin/
+
+# Prevent Crawling Dynamic URLs
+Disallow: /*?*
+Disallow: /*.php$
+
+# Allow Main Pages
+Allow: /index.php
+
+# Sitemap Location
+Sitemap: https://www.azyntrex.com/sitemap.xml
+
+# Crawl Delay
+Crawl-delay: 10

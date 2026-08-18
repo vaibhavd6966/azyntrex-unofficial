@@ -1,0 +1,214 @@
+/* =========================
+   PREMIUM LIGHT NAVBAR
+========================= */
+
+nav{
+
+    position:fixed;
+
+    width:100%;
+
+    top:0;
+
+    left:0;
+
+    z-index:999;
+
+    backdrop-filter:blur(18px);
+
+    background:rgba(255,255,255,0.88);
+
+    border-bottom:1px solid rgba(0,0,0,0.06);
+
+    box-shadow:
+    0 4px 20px rgba(0,0,0,0.04);
+}
+
+/* CONTAINER */
+
+.nav-wrapper{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:18px 0;
+}
+
+/* LOGO */
+
+.logo{
+
+    display:flex;
+
+    align-items:center;
+}
+
+.logo img{
+
+    height:70px;
+
+    object-fit:contain;
+}
+
+/* NAVIGATION */
+
+.nav-links{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:35px;
+}
+
+/* LINKS */
+
+.nav-links a{
+
+    color:#111827;
+
+    text-decoration:none;
+
+    font-size:15px;
+
+    font-weight:600;
+
+    position:relative;
+
+    transition:0.3s;
+}
+
+/* HOVER EFFECT */
+
+.nav-links a::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:0;
+
+    height:2px;
+
+    background:#2563eb;
+
+    left:0;
+
+    bottom:-6px;
+
+    transition:0.3s;
+}
+
+.nav-links a:hover::after{
+
+    width:100%;
+}
+
+.nav-links a:hover{
+
+    color:#2563eb;
+}
+
+/* CTA BUTTON */
+
+.nav-btn{
+
+    padding:13px 24px;
+
+    border-radius:50px;
+
+    background:#2563eb;
+
+    color:white !important;
+
+    font-weight:600;
+
+    box-shadow:
+    0 10px 25px rgba(37,99,235,0.25);
+
+    transition:0.3s;
+}
+
+.nav-btn:hover{
+
+    background:#1d4ed8;
+
+    transform:translateY(-3px);
+}
+
+/* MOBILE MENU BUTTON */
+
+.menu-btn{
+
+    display:none;
+
+    font-size:28px;
+
+    color:#111827;
+
+    cursor:pointer;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px){
+
+    .nav-links{
+
+        position:absolute;
+
+        top:100%;
+
+        left:0;
+
+        width:100%;
+
+        background:white;
+
+        flex-direction:column;
+
+        align-items:flex-start;
+
+        padding:30px;
+
+        gap:25px;
+
+        display:none;
+
+        box-shadow:
+        0 10px 30px rgba(0,0,0,0.08);
+    }
+
+    .nav-links.active{
+
+        display:flex;
+    }
+
+    .menu-btn{
+
+        display:block;
+    }
+
+    .logo img{
+
+        height:55px;
+    }
+}
+
+/* EXTRA SMALL */
+
+@media(max-width:500px){
+
+    .nav-wrapper{
+
+        padding:15px 0;
+    }
+
+    .logo img{
+
+        height:48px;
+    }
+}
